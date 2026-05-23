@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-telkom-red: #E12026;
+  /* Merah Terang (Courage) */
+  --color-telkom-crimson: #9E0B0E;
+  /* Merah Gelap/Tua (Exploration) */
+  --color-telkom-dark: #111111;
+  /* Hitam (Character Strength) */
+  --color-telkom-gray: #7A7A7A;
+  /* Abu-abu (Modern Technology) */
+  --color-telkom-light: #F9F9F9;
+  /* Latar Putih Bersih */
+}
